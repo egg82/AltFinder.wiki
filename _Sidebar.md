@@ -19,7 +19,6 @@ Contents
 * Commands
 * Permissions
 * FAQ
-  * Sources
   * Errors
 
 ### Features
