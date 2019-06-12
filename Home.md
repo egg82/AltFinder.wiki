@@ -6,13 +6,13 @@ Welcome to the AltFinder wiki! You will find installation instructions, document
 
 ### Setting Up
 
-The **Setup** section will have everything you need to get Anti-VPN running on your server or network. It's recommended to read through the entire section, but you should just be able to pick some subsections that might seem useful.
+The **Setup** section will have everything you need to get AltFinder running on your server or network. It's recommended to read through the entire section, but you should just be able to pick some subsections that might seem useful.
 
 ---
 
 ### Support
 
 Free support for the project is available on the appropriate forums.
-* Bukkit: https://www.spigotmc.org/resources/anti-vpn.58291/
-* Bungee: https://www.spigotmc.org/threads/anti-vpn-bungee.328683/
+* Bukkit: https://www.spigotmc.org/resources/altfinder.57678/
+* Bungee: https://www.spigotmc.org/resources/altfinder-bungee.64194/
 * Velocity: https://forums.velocitypowered.com/t/altfinder-track-and-find-potential-alt-accounts-with-ease/208
