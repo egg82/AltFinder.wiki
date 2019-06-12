@@ -15,8 +15,6 @@ Contents
 * [Configuration](https://github.com/egg82/AltFinder/wiki/Configuration)
   * [Storage](https://github.com/egg82/AltFinder/wiki/Configuration#Storage)
   * [Redis/RabbitMQ](https://github.com/egg82/AltFinder/wiki/Configuration#RedisRabbitMQ)
-  * [Sources](https://github.com/egg82/AltFinder/wiki/Configuration#Sources)
-  * [Kick](https://github.com/egg82/AltFinder/wiki/Configuration#Kick)
   * [General](https://github.com/egg82/AltFinder/wiki/Configuration#General)
 * Commands
 * Permissions
